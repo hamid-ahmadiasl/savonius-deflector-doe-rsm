@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this repository or dataset, please cite the accompanying Wind Engineering article."
+title: "Savonius Deflector DOE–RSM Companion Repository"
+type: software
+authors:
+  - family-names: "Ahmadi Asl"
+    given-names: "Hamid"
+    orcid: "https://orcid.org/0009-0001-1999-7205"
+repository-code: "https://github.com/hamid-ahmadiasl/savonius-deflector-doe-rsm"
+license: MIT
+keywords:
+  - Savonius wind turbine
+  - design of experiments
+  - response surface methodology
+  - ANOVA
+preferred-citation:
+  type: article
+  title: "CFD-based design-space analysis of deflector parameters for driving-side flow control in a Savonius wind turbine using design of experiments and response surface methodology"
+  authors:
+    - family-names: "Ahmadi Asl"
+      given-names: "Hamid"
+      orcid: "https://orcid.org/0009-0001-1999-7205"
+    - family-names: "Farshneshani"
+      given-names: "Kimia Sadat"
+    - family-names: "Soleimani"
+      given-names: "Paria"
+  journal: "Wind Engineering"
+  year: 2026
+  doi: "10.1177/0309524X261514304"
+  url: "https://journals.sagepub.com/doi/10.1177/0309524X261514304"
